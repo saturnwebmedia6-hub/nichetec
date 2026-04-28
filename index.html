@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NICHETEC ENGINEERING</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <!-- css link -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Animation link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- font Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!--============================ Navbar Start=============================== -->
+
+    <nav id="navbar" class="navbar navbar-expand-lg navbar-light bg-white sticky-top ">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="assets/img/nichetec-logo.png" alt="header-logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse " id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about-us.html">About </a>
+                    </li>
+                    <div class="dropdown">
+                        <a class="btn  dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Services
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="trading.html">Trading Services</a></li>
+                            <li><a class="dropdown-item" href="engineering-services.html">Engineering Services</a></li>
+
+                        </ul>
+                    </div>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact-us.html">Contact </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--============================ Navbar End=============================== -->
+   
+    <!--============================ Slider  =============================== -->
+    <!-- <div class="slider">
+        <div class="slides">
+            <img src="assets/img/Nichetech banner.png" class="slide" />
+            <img src="assets/img/Nichetech banner 2.png" class="slide" />
+        </div>
+
+        <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </div> -->
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="assets/img/nichetech-banner-1.png" class="d-block w-100 img-fluid" alt="slide1">
+    </div>
+
+    <div class="carousel-item">
+      <img src="assets/img/nichetech-banner-2.png" class="d-block w-100 img-fluid" alt="slide2">
+    </div>
+
+  
+
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+    <!--============================ About =============================== -->
+    <section class="about-section container pt-4 pb-4">
+        <div class="d-md-flex row ">
+            <div class="col-lg-6 ps-lg-5">
+                <img src="assets/img/abt.jpg" class="img-fluid" alt="about-us-image">
+            </div>
+            <div class="col-lg-6  pt-3">
+                <div class="page-title">
+
+                    <h2 class="about-h3 pt-lg-4 pb-md-2 ">About Us</h2>
+
+                </div>
+                <p>NICHETEC ENGINEERING AND TRADING – FZCO, a Dubai based company, with the overall goal of serving
+                    clients worldwide. We
+                    provide outstanding customer service, exemplified by our broad experience in identifying,
+                    negotiating and managing
+                    logistics of industrial parts, and equipment.
+                    NICHETEC ENGINEERING AND TRADING – FZCO, a Dubai based company, with the overall goal of serving
+                    clients worldwide.</p>
+                <p>We provide outstanding customer service, exemplified by our broad experience in identifying,
+                    negotiating and managing
+                    logistics of industrial parts, and equipment.
+                    Our products include metal profiles, castings, forgings, machined parts in Mild Steel, Stainless
+                    Steel, Aluminium etc.,</p>
+                </p>
+                <a href="about-us.html" class="read-more text-decoration-none"> Read More <i
+                        class="bi bi-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+    <!--============================ Services =============================== -->
+    <section class="services-sec pt-5" style="background-color:#d0dce3; background-attachment: fixed;">
+        <h2 class="text-center container pb-3"> Our Services</h2>
+        <div class="card-section container d-md-flex">
+            <div class="d-flex justify-content-between col-md-6 p-lg-4">
+                <div>
+                    <i class="bi bi-gear pe-3 fs-2" style="color: #0a6297;"></i>
+                </div>
+                <div>
+                    <h4>
+                        Engineering Services
+                    </h4>
+                    <p style="text-align: justify;">We provide a broad range of engineering services with expertise in
+                        Design, Detail Engineering, and
+                        Inspection of
+                        mechanical systems and equipment.
+                        <br>
+                        <a href="engineering-services.html" class="read-more text-decoration-none "> Read More <i
+                                class="bi bi-arrow-right"></i></a>
+                    </p>
+                </div>
+            </div>
+            <div class="d-flex col-md-6 p-lg-4">
+                <div>
+                    <i class="bi bi-gear pe-3 fs-2" style="color: #0a6297;"></i>
+                </div>
+                <div>
+                    <h4>
+                        Trading Services
+                    </h4>
+                    <p style="text-align: justify;">With years of experience in international trade, we provide
+                        comprehensive trading
+                        solutions that
+                        ensure quality,
+                        reliability, and value for money.
+                        <br>
+                        <a href="trading.html" class="read-more text-decoration-none "> Read More <i
+                                class="bi bi-arrow-right"></i></a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--============================ Gallery =============================== -->
+    <!-- <section class="gallery container pb-4 mb-3 pt-4">
+        <div>
+            <h3 class="text-center pb-4"> Our Gallery</h3>
+        </div>
+        <div class="d-md-flex justify-content-center  ">
+            <div>
+                <img src="assets/img/1.jpg" class="img-fluid border mb-2  mb-lg-2 m-md-2" style="border: 2px solid red;"
+                    alt="img">
+            </div>
+            <div>
+                <img src="assets/img/2.jpg" class="img-fluid border  mb-2 mb-lg-0 m-md-2" alt="img">
+            </div>
+            <div>
+                <img src="assets/img/3.jpg" class="img-fluid border  mb-2 mb-lg-0 m-md-2" alt="img">
+            </div>
+
+
+        </div>
+        <div class="d-md-flex justify-content-center  ps-lg-0">
+            <div>
+                <img src="assets/img/4.jpg" class="img-fluid border  mb-2 mb-lg-2 m-md-2" alt="img">
+            </div>
+            <div>
+                <img src="assets/img/5.jpg" class="img-fluid border  mb-2 mb-lg-0 m-md-2" alt="img">
+            </div>
+            <div>
+                <img src="assets/img/6.jpg" class="img-fluid border  mb-2 mb-lg-0 m-md-2" alt="img">
+            </div>
+
+
+        </div>
+        <div class="d-md-flex justify-content-center  ps-lg-0">
+            <div>
+                <img src="assets/img/7.jpg" class="img-fluid border  mb-2 mb-lg-0 m-md-2" alt="img">
+            </div>
+            <div>
+                <img src="assets/img/8.jpg" class="img-fluid border  mb-2 mb-lg-0 m-md-2" alt="img">
+            </div>
+            <div>
+                <img src="assets/img/9.jpg" class="img-fluid border  mb-2 mb-lg-0 m-md-2" alt="img">
+            </div>
+
+
+        </div>
+    </section> -->
+
+
+    <section class="pt-5 pb-5">
+        <h2 class="text-center mb-5">Our Gallery</h2>
+        <div class="container ">
+
+            <div class="gallery">
+                <div class="gallery-item"><img src="assets/img/1.jpg" alt="Image 1" /></div>
+                <div class="gallery-item"><img src="assets/img/2.jpg" alt="Image 2" /></div>
+                <div class="gallery-item"><img src="assets/img/3.jpg" alt="Image 3" /></div>
+                <div class="gallery-item"><img src="assets/img/4.jpg" alt="Image 4" /></div>
+                <div class="gallery-item"><img src="assets/img/5.jpg" alt="Image 5" /></div>
+                <div class="gallery-item"><img src="assets/img/6.jpg" alt="Image 6" /></div>
+                <div class="gallery-item"><img src="assets/img/7.jpg" alt="Image 6" /></div>
+                <div class="gallery-item"><img src="assets/img/8.jpg" alt="Image 6" /></div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <!--============================ cnt =============================== -->
+    <section class="cnt-section pt-5 pb-5" style="background-color:#d0dce3;">
+        <div class="cnt-sec container d-md-flex justify-content-between">
+            <div>
+                <h4 style="color: #0a6297;  font-family: 'Josefin Sans', sans-serif;">Get in touch with us.. We love to
+                    serve you..</h4>
+            </div>
+            <a href="contact-us.html" class="text-decoration-none  p-2 "
+                style="color: #0a6297; border: 2px solid #0a6297; font-family: 'Josefin Sans', sans-serif;">WRITE
+                TO
+                US</a>
+        </div>
+    </section>
+    <!--============================ Footer =============================== -->
+    <footer class="footer-sec text-white pt-5 ">
+        <div class="footer-wrapper container d-md-flex justify-content-between">
+            <div class="row row-cols-md-2 row-cols-lg-4">
+                <div>
+                    <h5 class="mb-3">ABOUT US</h5>
+                    <p>NICHETEC ENGINEERING AND TRADING – FZCO, a Dubai based company, with the overall goal of serving
+                        clients worldwide. </p>
+                </div>
+                <div>
+                    <h5 class="mb-3 ps-lg-4">OUR SERVICES</h5>
+                    <ul>
+
+                        <li class=""><a href="trading.html" class="text-decoration-none text-white">Trading Services</a>
+                        </li>
+                        <li class=""><a href="engineering-services.html"
+                                class="text-decoration-none text-white">Engineering
+                                Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="mb-3 ps-lg-4">Quick Menu</h5>
+                    <ul>
+                        <li><a href="about-us.html" class="text-decoration-none text-white">About </a>
+                        </li>
+                        <li><a href="contact-us.html" class="text-decoration-none text-white">Contact Us</a>
+                        </li>
+                    </ul>
+
+                </div>
+                <div>
+                    <h5 class="mb-3">GET IN TOUCH</h5>
+                    <div class="d-flex ">
+                        <div>
+                            <i class="bi bi-geo-alt-fill me-3"></i>
+                        </div>
+                        <div>
+                            <p> P O BOX 17110, IFZA Business Park,<br>
+                                Dubai Digital Park, Dubai Silicon Oasis,
+                                <br>
+                                Dubai, United Arab Emirates.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <div>
+                            <i class="bi bi-telephone me-3"></i>
+                        </div>
+                        <div>
+                            <p>+ 971 547266180
+                            </p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <div>
+                            <i class="bi bi-envelope me-3"></i>
+                        </div>
+                        <div>
+                            <p>info@nichetec.net
+                            </p>
+                        </div>
+                    </div>
+                    <div class="d-flex">
+                        <div>
+                            <i class="bi bi-globe me-3"></i>
+                        </div>
+                        <div>
+                            <p>www.nichetec.net
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div>
+            <p class="text-center bg-dark text-white mb-0 p-2">© 2025 Nichetec. All Rights Reserved. Design & Developed
+                by <a href="https://www.saturnwebmedia.com/" target="_blank"
+                    class="text-decoration-none text-white">Saturn Web
+                    Media</a> </p>
+
+        </div>
+
+
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- end -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const navbar = document.getElementById('navbar');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                navbar.classList.add('navbar-scroll-shadow');
+            } else {
+                navbar.classList.remove('navbar-scroll-shadow');
+            }
+        });
+        let currentIndex = 0;
+        const slides = document.querySelector('.slides');
+        const totalSlides = document.querySelectorAll('.slide').length;
+
+        function showSlide(index) {
+            if (index >= totalSlides) currentIndex = 0;
+            else if (index < 0) currentIndex = totalSlides - 1;
+            else currentIndex = index;
+
+            slides.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }
+
+        function moveSlide(direction) {
+            showSlide(currentIndex + direction);
+        }
+
+        setInterval(() => {
+            moveSlide(1);
+        }, 5000); // Auto slide every 5 seconds
+    </script>
+
+</body>
+
+</html>
